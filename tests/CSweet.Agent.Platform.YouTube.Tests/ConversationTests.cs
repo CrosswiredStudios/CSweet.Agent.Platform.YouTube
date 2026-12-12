@@ -410,6 +410,7 @@ public sealed partial class ConversationTests
         {
             cancellationToken.ThrowIfCancellationRequested(); Calls++;
             LastMaxOutputTokens = options!.MaxOutputTokens; Assert.Equal(0.2f, options.Temperature);
+            Assert.Equal(ReasoningEffort.High, options.Reasoning?.Effort);
             Instructions = messages.First().Text; LastData = messages.Last().Text; Tools = options.Tools?.ToArray() ?? [];
             return Task.FromResult(new ChatResponse(new ChatMessage(ChatRole.Assistant, outputs.Dequeue())));
         }
