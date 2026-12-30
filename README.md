@@ -1,5 +1,7 @@
 # YouTube Manager
 
+[Version 0.6.0](releases/0.6.0.md) uses SDK 5.80.0 for shared ticket discussions and recovery within existing permissions.
+
 Conversational C-Sweet specialist for a company's YouTube channel. The agent uses
 an explicitly bound YouTube connector; it never receives Google credentials or
 raw authenticated network access.
